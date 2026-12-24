@@ -33,7 +33,7 @@ Tudo isso fica em um programa para Windows, com um botão para cada rotina.
 
 - **[Apps de saúde](https://github.com/henriquemichalsky/saude-app):** registro de dieta com as contas feitas por código.
 - **ritmo.:** diário de treino instalado no celular, com cargas e progressão.
-- **Rosquinha:** widget para Windows que mostra o uso do Claude e o andamento das conversas.
+- **Widget de acompanhamento do uso do Claude:** mostra no Windows os limites do plano e o andamento das conversas.
 - **Conversor para Kindle:** transforma PDF, Word ou imagem em EPUB e envia para o aparelho.
 - **Análise de carteira:** acompanhamento de investimentos e FIIs.
 

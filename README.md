@@ -21,21 +21,13 @@ Sou economista e analista financeiro, de Vila Velha (ES). Quando uma tarefa do t
 
 Tudo isso fica em um programa para Windows, com um botão para cada rotina.
 
-## SaaS e portfólio
+## Projetos
 
 - **Saas Financeiro:** ERP financeiro para empresas de serviço, com vendas, comissões, despesas, DRE e fluxo de caixa. Várias empresas no mesmo sistema, com os dados isolados. React, TypeScript e Postgres. [Ver demonstração](https://henriquemichalsky.github.io/saas-financeiro-demo/) (dados fictícios)
-- **BuscAI:** agente de WhatsApp que encontra ofertas e responde com links de afiliado.
 - **[Atraso em entregas de e-commerce](https://github.com/henriquemichalsky/brazilian-ecommerce-delay-analysis):** análise e modelo preditivo com dados públicos da Olist.
 - **[Detecção de fraude bancária](https://github.com/henriquemichalsky/Deteccao-de-Fraude-Bancaria-com-Machine-Learning):** Random Forest com balanceamento SMOTE.
-- **[Semantrix](https://github.com/henriquemichalsky/Projeto-Semantrix---EBAC):** análise semântica de textos com PLN.
-
-## Feitos para o meu dia a dia
-
 - **[Apps de saúde](https://github.com/henriquemichalsky/saude-app):** registro de dieta com as contas feitas por código.
-- **ritmo.:** diário de treino instalado no celular, com cargas e progressão.
 - **Widget de acompanhamento do uso do Claude:** mostra no Windows os limites do plano e o andamento das conversas.
-- **Conversor para Kindle:** transforma PDF, Word ou imagem em EPUB e envia para o aparelho.
-- **Análise de carteira:** acompanhamento de investimentos e FIIs.
 
 <div align="center">
 
